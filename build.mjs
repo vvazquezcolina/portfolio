@@ -3,6 +3,7 @@
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { fetchContributions } from "./lib/contributions.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = join(ROOT, "dist");
@@ -18,6 +19,16 @@ const CASES_URL = "https://github.com/vvazquezcolina/ai-agent-workflows/tree/mai
 const TAGLINE = "I build AI agents, automations and products that ship.";
 const DESCRIPTION =
   "Victor Vázquez, AI engineer and tech PM in Cancún, Mexico. I build AI agents, automations and products that ship. Projects, case studies and experience.";
+
+// GitHub contributions for the current year, baked into the HTML so it shows without JS.
+// Falls back to the committed snapshot if GitHub can't be reached during the build.
+let contributions;
+try {
+  contributions = await fetchContributions();
+} catch (error) {
+  contributions = JSON.parse(readFileSync(join(ROOT, "data/contributions.json"), "utf8"));
+  console.warn(`Contributions: using snapshot (${error.message})`);
+}
 
 const projects = JSON.parse(readFileSync(join(ROOT, "data/projects.json"), "utf8"));
 const cases = JSON.parse(readFileSync(join(ROOT, "data/case-studies.json"), "utf8"));
@@ -214,13 +225,17 @@ const home = page({
 <section class="hero" aria-labelledby="hero-title">
   <div class="wrap">
     <h1 id="hero-title">Hi, I'm Victor Vázquez.</h1>
-    <p class="lead">${TAGLINE}</p>
-    <p class="context">Tech Innovation &amp; PM at <strong>Mandala Group</strong> in Cancún, Mexico. Previously Senior AI Developer at <strong>Pricepoint</strong>, Montreal. Founder of <strong>ACID MKT</strong>.</p>
+    <p class="lead">I build AI agents, automations and products that ship to production.</p>
+    <div class="intro">
+      <p>Since 2019 I've owned the full digital stack at <strong>Mandala Group</strong>, a nightlife group with venues in five Mexican cities and Madrid: eight brand sites, ticketing and reser&shy;vations data, an AI WhatsApp agent that handles first-touch customer service, and a role-scoped MCP server that lets the team query production systems in plain lan&shy;guage. Today I lead Tech Innovation &amp; PM there.</p>
+      <p>I work AI-first. Claude Code, Codex and Cursor do most of the imple&shy;men&shy;tation across 40+ repos&shy;itories; I own the archi&shy;tecture, the guard&shy;rails and what reaches production. Previously <strong>Senior AI Developer at Pricepoint</strong>, a Montreal startup building AI-powered hotel pricing. I also run <strong>ACID MKT</strong>, my digital marketing studio in Cancún.</p>
+      <p>Remote-first from Cancún. I work in Span&shy;ish, English and French.</p>
+    </div>
     <div class="actions">
       <a class="btn btn-primary" href="${MAILTO}">Email me</a>
       <a class="btn" href="#work">View work</a>
     </div>
-    <p class="proof">8+ years in production · 40+ repositories · +92% online sales at Mandala Group</p>
+    <p class="proof">8+ years in production · 40+ repositories · <a href="${GITHUB}"><span class="live" aria-hidden="true"></span><span data-contributions>${contributions.total.toLocaleString("en-US")}</span> contributions on GitHub in <span data-year>${contributions.year}</span></a></p>
   </div>
 </section>
 
@@ -434,4 +449,5 @@ projects.forEach((p, i) => {
 writeFileSync(join(OUT, "sitemap.xml"), sitemap);
 writeFileSync(join(OUT, "robots.txt"), robots);
 writeFileSync(join(OUT, "llms.txt"), llms);
+writeFileSync(join(OUT, "contributions.json"), JSON.stringify(contributions));
 console.log(`Built ${projects.length + 2} pages for ${SITE} into dist/`);

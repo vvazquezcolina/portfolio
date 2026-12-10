@@ -5,7 +5,8 @@
   "description": "Victor Vázquez's portfolio: static site, no dependencies.",
   "scripts": {
     "build": "node build.mjs",
-    "stars": "node scripts/stars.mjs"
+    "stars": "node scripts/stars.mjs",
+    "test": "node --test test/*.test.mjs"
   },
   "engines": {
     "node": ">=20"

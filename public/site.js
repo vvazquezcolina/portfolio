@@ -46,3 +46,31 @@ if (videos.length && "IntersectionObserver" in window) {
 
   reduce.addEventListener("change", () => videos.forEach(sync));
 }
+
+// Live GitHub contributions: the build already printed a number; refresh it from
+// /api/contributions and count up from 90% of the value. Keeps the build number on failure.
+const counter = document.querySelector("[data-contributions]");
+if (counter) {
+  fetch("/api/contributions")
+    .then((response) => (response.ok ? response.json() : Promise.reject(new Error(String(response.status)))))
+    .then(({ year, total }) => {
+      if (!Number.isFinite(total)) return;
+      const yearEl = document.querySelector("[data-year]");
+      if (yearEl && year) yearEl.textContent = year;
+      const format = (n) => n.toLocaleString("en-US");
+      if (reduce.matches) {
+        counter.textContent = format(total);
+        return;
+      }
+      const from = Math.round(total * 0.9);
+      const start = performance.now();
+      const duration = 900;
+      const step = (now) => {
+        const t = Math.min(1, (now - start) / duration);
+        counter.textContent = format(Math.round(from + (total - from) * (1 - (1 - t) ** 3)));
+        if (t < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    })
+    .catch(() => {});
+}
