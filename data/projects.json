@@ -1,5 +1,28 @@
 [
   {
+    "slug": "claude-tracking",
+    "title": "claude-tracking",
+    "short": "Open-source Claude Code plugin that audits GA4, Google Tag Manager and Meta Pixel / Conversions API from the hits that actually leave the browser. Graded by the network, not by guesses.",
+    "long": [
+      "Tracking audits usually fail in the same few ways: a screenshot taken as proof, a GTM publish checked against a cached container, a duplicate-pixel warning that sends people after the wrong snippet, purchases counted twice by a forgotten Conversions API source, parameters tracked but never registered as custom dimensions.",
+      "claude-tracking loads the page in headless Chrome, decodes every measurement hit that leaves the browser, downloads each GTM container fresh and maps every hit back to the tag that produced it. Every finding cites the hits that prove it.",
+      "It works as a closed loop: Claude proposes a fix, you apply it, Claude re-runs the capture, and the item only closes when the network shows the expected result. It comes from real incidents debugging analytics on production brand sites.",
+      "Install it with /plugin marketplace add vvazquezcolina/claude-tracking, then /plugin install tracking@claude-tracking."
+    ],
+    "tags": [
+      "Claude Code plugin",
+      "GA4",
+      "Google Tag Manager",
+      "Meta Pixel",
+      "Playwright"
+    ],
+    "repo": "https://github.com/vvazquezcolina/claude-tracking",
+    "demo": null,
+    "image": "/art/card-claude-tracking.svg",
+    "imageAlt": "Pixel-art menu board card for claude-tracking: a browser chart and a magnifier with a check mark",
+    "stars": 0
+  },
+  {
     "slug": "ai-agent-workflows",
     "title": "AI Agent Workflows",
     "short": "My production setup for running AI agents as the primary code-execution layer: skills, multi-agent workflows, standards and case studies from a 40+ repo single-engineer portfolio.",
@@ -8,7 +31,13 @@
       "It is the system I use daily to maintain a 40+ repository portfolio as a single engineer: Mandala Group's commerce stack across five Mexican cities and Madrid, plus side-project SaaS work.",
       "Inside: reusable Claude Code skills, multi-agent patterns (planner, generator, evaluator) with guardrails and a human-vs-agent decision tree, standards for code quality, testing, observability and release safety, and case studies of real systems built this way."
     ],
-    "tags": ["Claude Code", "Codex", "Cursor", "MCP", "Multi-agent"],
+    "tags": [
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "MCP",
+      "Multi-agent"
+    ],
     "repo": "https://github.com/vvazquezcolina/ai-agent-workflows",
     "demo": null,
     "image": "/art/card-ai-agent-workflows.svg",
@@ -24,7 +53,12 @@
       "Six design-focused skills and a no-skill baseline each generated the same landing page from three prompt lengths (one line, a paragraph and a full creative brief), so prompt length was the only variable. Each site was built by a fresh, isolated agent with access only to its assigned skill.",
       "All 21 sites were then scored blind, by code, from 1 to 5 on 10 design dimensions. The live viewer lets you browse every prompt, every site and the score breakdown behind each verdict."
     ],
-    "tags": ["Agent skills", "Claude Code", "Evaluation", "Web design"],
+    "tags": [
+      "Agent skills",
+      "Claude Code",
+      "Evaluation",
+      "Web design"
+    ],
     "repo": "https://github.com/vvazquezcolina/design-coloseum",
     "demo": "https://design-colosseum.vercel.app",
     "image": "/img/projects/design-coloseum.webp",
@@ -40,7 +74,14 @@
       "Pick a hotel room and a night, optionally add an occupancy hint or a context note, and OpenAI gpt-5.4-mini suggests a price with a one-paragraph rationale. The model sees the base price, the current rate, the date, an occupancy signal and the note. Every suggestion is stored with its inputs, the model used, token usage and cache-hit status, so the system can be audited over time.",
       "The live demo runs in demo mode, at zero cost and without an API key: a deterministic rule engine applies the same rules the prompt spells out (occupancy curve, weekend premium, event keywords and a 70% to 250% of base guardrail) and explains the result with a template."
     ],
-    "tags": ["Next.js 14", "Prisma", "OpenAI", "TypeScript", "Vitest", "GitHub Actions"],
+    "tags": [
+      "Next.js 14",
+      "Prisma",
+      "OpenAI",
+      "TypeScript",
+      "Vitest",
+      "GitHub Actions"
+    ],
     "repo": "https://github.com/vvazquezcolina/pricepoint-pricing-sandbox",
     "demo": "https://pricepoint-pricing-sandbox.vercel.app",
     "image": "/img/projects/pricepoint-pricing-sandbox.webp",
@@ -56,7 +97,14 @@
       "Build a lineup, design a 3D mainstage (lights, trusses, screens and layout) in a React Three Fiber scene that only loads when needed, place the venue on Google Maps and generate a downloadable poster that combines everything. One Zustand store carries the state across all four steps.",
       "It started as a weekend experiment with React Three Fiber and Google Maps, and turned into a reusable creative tool."
     ],
-    "tags": ["Next.js 15", "React Three Fiber", "Three.js", "Google Maps", "Zustand", "TypeScript"],
+    "tags": [
+      "Next.js 15",
+      "React Three Fiber",
+      "Three.js",
+      "Google Maps",
+      "Zustand",
+      "TypeScript"
+    ],
     "repo": "https://github.com/vvazquezcolina/vcc-march-06",
     "demo": "https://vcc-march-06.vercel.app",
     "image": "/img/projects/vcc-march-06.webp",
@@ -72,7 +120,13 @@
       "Every page ships schema.org JSON-LD through schema-dts, a clear heading hierarchy and short quotable answers, plus an llms.txt manifest for AI crawlers. Pages are generated statically from typed JSON data (16 cities, 16 stadiums, 48 teams, around 200 pages) with no CMS, with Spanish and English routing and hreflang alternates.",
       "The core bet: search traffic and LLM citations are now the same funnel, and sites built for one tend to win the other."
     ],
-    "tags": ["Next.js 16", "schema-dts", "llms.txt", "SEO", "GEO"],
+    "tags": [
+      "Next.js 16",
+      "schema-dts",
+      "llms.txt",
+      "SEO",
+      "GEO"
+    ],
     "repo": "https://github.com/vvazquezcolina/superfan1",
     "demo": "https://www.superfaninfo.com",
     "image": "/img/projects/superfan1.webp",
@@ -88,7 +142,13 @@
       "Fear is the mechanic: every hit you take raises a fear meter, and your damage with it, up to +75%. Each of the twelve levels plays differently (match-3 battles, memory games and broken paintings to reassemble piece by piece) and each one is a tribute to a Van Gogh painting, with a fear as its boss.",
       "Vanilla HTML, CSS and JavaScript with zero dependencies, zero images and no build step. All the art is painted on canvas with procedural brushstrokes and the sound is synthesized with WebAudio, so the whole game weighs around 110 KB and runs on any phone."
     ],
-    "tags": ["JavaScript", "Canvas", "WebAudio", "PWA", "Game design"],
+    "tags": [
+      "JavaScript",
+      "Canvas",
+      "WebAudio",
+      "PWA",
+      "Game design"
+    ],
     "repo": "https://github.com/vvazquezcolina/esli",
     "demo": "https://esli.vercel.app",
     "image": "/img/projects/esli.webp",
@@ -104,7 +164,12 @@
       "A reminder that the browser ships with a competent game engine: about 60 FPS on a mid-range phone, high scores in localStorage, WebAudio sound and full touch controls, with no build step, bundler or dependencies.",
       "Built in a weekend between client work."
     ],
-    "tags": ["Canvas API", "JavaScript", "WebAudio", "Zero dependencies"],
+    "tags": [
+      "Canvas API",
+      "JavaScript",
+      "WebAudio",
+      "Zero dependencies"
+    ],
     "repo": "https://github.com/vvazquezcolina/coffee-rush",
     "demo": "https://coffee-rush.vercel.app",
     "image": "/img/projects/coffee-rush.webp",
@@ -120,7 +185,13 @@
       "The public repo is the first iteration: Spanish, English and French routing with locale-aware SEO, a Travelpayouts adapter for activities, flights and hotels, affiliate click tracking and a build-time SEO pipeline. Its README is candid about what did not work, such as an unversioned adapter that broke when the API changed shape.",
       "The repo is kept for reference; the rewrite lives in a private repo."
     ],
-    "tags": ["React", "Express", "TypeScript", "Travelpayouts", "i18n"],
+    "tags": [
+      "React",
+      "Express",
+      "TypeScript",
+      "Travelpayouts",
+      "i18n"
+    ],
     "repo": "https://github.com/vvazquezcolina/tulumtkts2",
     "demo": "https://www.tulumtkts.com",
     "image": "/img/projects/tulumtkts2.webp",
