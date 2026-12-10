@@ -195,7 +195,8 @@ const jobs = [
       "Role-scoped MCP server over four production business systems, used from Claude, ChatGPT and an internal agent.",
     ],
   },
-  { role: "Founder", org: "ACID MKT, Cancún", when: "2020 – present", result: "Digital marketing studio serving clients across Mexico: web, SEO, branding and social media." },
+  { role: "Partner & Sales Engineer", org: "Sesh With Friends, Mexico & Canada", when: "2025 – present", result: "AI training and consulting for freelancers and small businesses. I lead sales: AI and automation audits that turn into custom AI workflows, matching each business with the right tools." },
+  { role: "Founder & Sales Engineer", org: "ACID MKT, Cancún", when: "2020 – present", result: "Digital marketing studio serving clients across Mexico. I run pre-sales end to end: discovery, technical scoping, proposals, quotes and live demos for web, SEO and AI automation projects." },
   { role: "Senior AI Developer (contract)", org: "Pricepoint, Montreal", when: "Aug – Dec 2026", result: "Shipped on an AI-powered hotel-pricing SaaS with AI agents as the primary execution layer." },
   { role: "Social Media & E-commerce Manager", org: "Meshico Group, Dubai", when: "Nov 2021 – Feb 2022", result: "+15% reservations via CRM automation and SevenRooms data." },
   { role: "E-Commerce Data Analyst", org: "Amstar DMC, Cancún", when: "Sep 2018 – Feb 2019", result: "+35% monthly organic visibility via an SEO relaunch." },
@@ -228,7 +229,7 @@ const home = page({
     <p class="lead">I build AI agents, automations and products that ship to production.</p>
     <div class="intro">
       <p>Since 2019 I've owned the full digital stack at <strong>Mandala Group</strong>, a nightlife group with venues in five Mexican cities and Madrid: eight brand sites, ticketing and reser&shy;vations data, an AI WhatsApp agent that handles first-touch customer service, and a role-scoped MCP server that lets the team query production systems in plain lan&shy;guage. Today I lead Tech Innovation &amp; PM there.</p>
-      <p>I work AI-first. Claude Code, Codex and Cursor do most of the imple&shy;men&shy;tation across 40+ repos&shy;itories; I own the archi&shy;tecture, the guard&shy;rails and what reaches production. Previously <strong>Senior AI Developer at Pricepoint</strong>, a Montreal startup building AI-powered hotel pricing. I also run <strong>ACID MKT</strong>, my digital marketing studio in Cancún.</p>
+      <p>I work AI-first. Claude Code, Codex and Cursor do most of the imple&shy;men&shy;tation across 40+ repos&shy;itories; I own the archi&shy;tecture, the guard&shy;rails and what reaches production. Previously <strong>Senior AI Developer at Pricepoint</strong>, a Montreal startup building AI-powered hotel pricing. I also run <strong>ACID MKT</strong>, my digital marketing studio in Cancún, and I'm a partner at <strong>Sesh With Friends</strong>, where we help small businesses put AI to work.</p>
       <p>Remote-first from Cancún. I work in Span&shy;ish, English and French.</p>
     </div>
     <div class="actions">
@@ -410,7 +411,7 @@ Sitemap: ${SITE}/sitemap.xml
 
 const llms = `# Victor Vázquez
 
-> AI engineer and tech PM in Cancún, Mexico. ${TAGLINE} Tech Innovation & PM at Mandala Group. Previously Senior AI Developer (contract) at Pricepoint, Montreal, Aug–Dec 2026. Founder of ACID MKT. Available for AI builds, agents, automations and consulting.
+> AI engineer and tech PM in Cancún, Mexico. ${TAGLINE} Tech Innovation & PM at Mandala Group. Previously Senior AI Developer (contract) at Pricepoint, Montreal, Aug–Dec 2026. Founder of ACID MKT and partner at Sesh With Friends. Available for AI builds, agents, automations and consulting.
 
 - Email: ${EMAIL}
 - Location: Cancún, México. Remote-first.
@@ -433,6 +434,7 @@ ${jobs.map((j) => `- ${j.role}, ${j.org} (${j.when}): ${j.result}`).join("\n")}
 - [GitHub](${GITHUB})
 - [LinkedIn](${LINKEDIN})
 - [ACID MKT](${ACID})
+- [Sesh With Friends](https://www.seshwithfriends.org)
 `;
 
 // ---------- Write ----------
