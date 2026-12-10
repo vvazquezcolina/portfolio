@@ -2,7 +2,7 @@
   {
     "slug": "claude-tracking",
     "title": "claude-tracking",
-    "short": "Open-source Claude Code plugin that audits GA4, Google Tag Manager and Meta Pixel / Conversions API from the hits that actually leave the browser. Graded by the network, not by guesses.",
+    "short": "Claude Code plugin that audits GA4, GTM and Meta Pixel from the hits that actually leave the browser.",
     "long": [
       "Tracking audits usually fail in the same few ways: a screenshot taken as proof, a GTM publish checked against a cached container, a duplicate-pixel warning that sends people after the wrong snippet, purchases counted twice by a forgotten Conversions API source, parameters tracked but never registered as custom dimensions.",
       "claude-tracking loads the page in headless Chrome, decodes every measurement hit that leaves the browser, downloads each GTM container fresh and maps every hit back to the tag that produced it. Every finding cites the hits that prove it.",
@@ -10,44 +10,22 @@
       "Install it with /plugin marketplace add vvazquezcolina/claude-tracking, then /plugin install tracking@claude-tracking."
     ],
     "tags": [
-      "Claude Code plugin",
+      "Claude Code",
+      "Playwright",
       "GA4",
       "Google Tag Manager",
-      "Meta Pixel",
-      "Playwright"
+      "Meta Pixel"
     ],
     "repo": "https://github.com/vvazquezcolina/claude-tracking",
     "demo": null,
-    "image": "/art/card-claude-tracking.svg",
-    "imageAlt": "Pixel-art menu board card for claude-tracking: a browser chart and a magnifier with a check mark",
-    "stars": 0
-  },
-  {
-    "slug": "ai-agent-workflows",
-    "title": "AI Agent Workflows",
-    "short": "My production setup for running AI agents as the primary code-execution layer: skills, multi-agent workflows, standards and case studies from a 40+ repo single-engineer portfolio.",
-    "long": [
-      "This repo documents the system I use to ship and operate production software with AI agents doing most of the writing, testing, refactoring and reviewing, and humans gating only where judgment, risk or accountability requires it.",
-      "It is the system I use daily to maintain a 40+ repository portfolio as a single engineer: Mandala Group's commerce stack across five Mexican cities and Madrid, plus side-project SaaS work.",
-      "Inside: reusable Claude Code skills, multi-agent patterns (planner, generator, evaluator) with guardrails and a human-vs-agent decision tree, standards for code quality, testing, observability and release safety, and case studies of real systems built this way."
-    ],
-    "tags": [
-      "Claude Code",
-      "Codex",
-      "Cursor",
-      "MCP",
-      "Multi-agent"
-    ],
-    "repo": "https://github.com/vvazquezcolina/ai-agent-workflows",
-    "demo": null,
-    "image": "/art/card-ai-agent-workflows.svg",
-    "imageAlt": "Pixel-art menu board card for AI Agent Workflows",
+    "video": "/video/claude-tracking",
+    "alt": "Terminal running a real claude-tracking dry-run audit of acidmkt.com and printing the report",
     "stars": 0
   },
   {
     "slug": "design-coloseum",
     "title": "Design Colosseum",
-    "short": "A blind, controlled experiment: six AI design skills and a no-skill control built the same site three times; 21 sites scored by code across 10 design dimensions.",
+    "short": "Blind experiment: six AI design skills vs. a no-skill control, 21 sites scored by code.",
     "long": [
       "Do AI design skills actually make AI-built websites better? And if so, which one, and by how much over just asking the model directly? The only honest way to answer is a controlled comparison: same base model, same brief, same output contract, one variable changed at a time.",
       "Six design-focused skills and a no-skill baseline each generated the same landing page from three prompt lengths (one line, a paragraph and a full creative brief), so prompt length was the only variable. Each site was built by a fresh, isolated agent with access only to its assigned skill.",
@@ -61,14 +39,14 @@
     ],
     "repo": "https://github.com/vvazquezcolina/design-coloseum",
     "demo": "https://design-colosseum.vercel.app",
-    "image": "/img/projects/design-coloseum.webp",
-    "imageAlt": "Screenshot of the Design Colosseum results viewer: a grid of seven AI-built landing pages with their blind scores out of 50",
+    "video": "/video/design-coloseum",
+    "alt": "Design Colosseum results viewer going from the grid of AI-built sites to one site and its blind score",
     "stars": 1
   },
   {
     "slug": "pricepoint-pricing-sandbox",
     "title": "Pricepoint Pricing Sandbox",
-    "short": "AI-driven hotel pricing: pick a room and a night, get a suggested rate with a written rationale. Next.js 14, Prisma, Vitest and GitHub Actions CI.",
+    "short": "AI hotel pricing: pick a room and a night, get a suggested rate with its rationale.",
     "long": [
       "A small AI-driven hotel-pricing app, built as a worked example of the ai-agent-workflows method applied to a full-stack SaaS in the hospitality-pricing domain.",
       "Pick a hotel room and a night, optionally add an occupancy hint or a context note, and OpenAI gpt-5.4-mini suggests a price with a one-paragraph rationale. The model sees the base price, the current rate, the date, an occupancy signal and the note. Every suggestion is stored with its inputs, the model used, token usage and cache-hit status, so the system can be audited over time.",
@@ -76,22 +54,22 @@
     ],
     "tags": [
       "Next.js 14",
-      "Prisma",
       "OpenAI",
-      "TypeScript",
+      "Prisma",
       "Vitest",
-      "GitHub Actions"
+      "GitHub Actions",
+      "TypeScript"
     ],
     "repo": "https://github.com/vvazquezcolina/pricepoint-pricing-sandbox",
     "demo": "https://pricepoint-pricing-sandbox.vercel.app",
-    "image": "/img/projects/pricepoint-pricing-sandbox.webp",
-    "imageAlt": "Screenshot of Pricepoint Pricing Sandbox: a list of hotel rooms next to a price-suggestion form and a suggested rate with its rationale",
+    "video": "/video/pricepoint-pricing-sandbox",
+    "alt": "Pricepoint Pricing Sandbox filling the pricing form and returning a suggested rate with its rationale",
     "stars": 0
   },
   {
     "slug": "vcc-march-06",
     "title": "Festival Builder",
-    "short": "Design a lineup, sculpt a 3D mainstage with React Three Fiber, pick a venue on Google Maps and export a poster.",
+    "short": "Design a lineup, sculpt a 3D mainstage, pick a venue on Google Maps and export a poster.",
     "long": [
       "A four-step interactive tool for designing an imaginary music festival. Promoters, clients and creative teams usually pitch the same imaginary festival on the same flat decks; this turns the pitch into an interactive artifact.",
       "Build a lineup, design a 3D mainstage (lights, trusses, screens and layout) in a React Three Fiber scene that only loads when needed, place the venue on Google Maps and generate a downloadable poster that combines everything. One Zustand store carries the state across all four steps.",
@@ -107,36 +85,36 @@
     ],
     "repo": "https://github.com/vvazquezcolina/vcc-march-06",
     "demo": "https://vcc-march-06.vercel.app",
-    "image": "/img/projects/vcc-march-06.webp",
-    "imageAlt": "Screenshot of Festival Builder's stage step: a 3D mainstage with lights and LED screens next to a panel of stage elements",
+    "video": "/video/vcc-march-06",
+    "alt": "Festival Builder showing its 3D mainstage from different camera angles",
     "stars": 0
   },
   {
-    "slug": "superfan1",
-    "title": "SuperFan Mundial 2026",
-    "short": "A Spanish-language World Cup 2026 travel guide built for search engines and LLMs. Next.js 16, schema-dts and llms.txt.",
+    "slug": "ai-agent-workflows",
+    "title": "AI Agent Workflows",
+    "short": "My production setup for running AI agents as the primary code-execution layer.",
     "long": [
-      "An independent Spanish-language travel guide to the FIFA World Cup 2026 across Mexico, the USA and Canada, engineered from day one to rank in search engines and to be cited by LLMs such as ChatGPT, Claude, Perplexity and Google AI Overviews.",
-      "Every page ships schema.org JSON-LD through schema-dts, a clear heading hierarchy and short quotable answers, plus an llms.txt manifest for AI crawlers. Pages are generated statically from typed JSON data (16 cities, 16 stadiums, 48 teams, around 200 pages) with no CMS, with Spanish and English routing and hreflang alternates.",
-      "The core bet: search traffic and LLM citations are now the same funnel, and sites built for one tend to win the other."
+      "This repo documents the system I use to ship and operate production software with AI agents doing most of the writing, testing, refactoring and reviewing, and humans gating only where judgment, risk or accountability requires it.",
+      "It is the system I use daily to maintain a 40+ repository portfolio as a single engineer: Mandala Group's commerce stack across five Mexican cities and Madrid, plus side-project SaaS work.",
+      "Inside: reusable Claude Code skills, multi-agent patterns (planner, generator, evaluator) with guardrails and a human-vs-agent decision tree, standards for code quality, testing, observability and release safety, and case studies of real systems built this way."
     ],
     "tags": [
-      "Next.js 16",
-      "schema-dts",
-      "llms.txt",
-      "SEO",
-      "GEO"
+      "Claude Code",
+      "Codex",
+      "Cursor",
+      "MCP",
+      "Multi-agent"
     ],
-    "repo": "https://github.com/vvazquezcolina/superfan1",
-    "demo": "https://www.superfaninfo.com",
-    "image": "/img/projects/superfan1.webp",
-    "imageAlt": "Screenshot of the SuperFan Mundial 2026 home page: a World Cup trip planner hero and host city, stadium and team counts",
+    "repo": "https://github.com/vvazquezcolina/ai-agent-workflows",
+    "demo": null,
+    "video": "/video/ai-agent-workflows",
+    "alt": "Scrolling through an ai-agent-workflows case study and its architecture diagram on GitHub",
     "stars": 0
   },
   {
     "slug": "esli",
     "title": "Esli: Las Piezas de Mí",
-    "short": "A ~110 KB painterly browser game about a painter who is scared of everything and goes anyway. Free, no ads, no sign-up.",
+    "short": "A ~110 KB painterly browser game about a painter who is scared of everything.",
     "long": [
       "Esli is scared of almost everything. One night the Grey Fog drinks the colors of her studio and breaks her self-portrait into twelve pieces, and she goes after them anyway, trembling. The game is in Spanish.",
       "Fear is the mechanic: every hit you take raises a fear meter, and your damage with it, up to +75%. Each of the twelve levels plays differently (match-3 battles, memory games and broken paintings to reassemble piece by piece) and each one is a tribute to a Van Gogh painting, with a fear as its boss.",
@@ -151,14 +129,36 @@
     ],
     "repo": "https://github.com/vvazquezcolina/esli",
     "demo": "https://esli.vercel.app",
-    "image": "/img/projects/esli.webp",
-    "imageAlt": "Screenshot of the Esli title screen: a Van Gogh style starry night painted in swirling brushstrokes behind the game's start menu",
+    "video": "/video/esli",
+    "alt": "Esli starting a game and playing a level",
+    "stars": 0
+  },
+  {
+    "slug": "superfan1",
+    "title": "SuperFan Mundial 2026",
+    "short": "Spanish-language World Cup 2026 travel guide built for search engines and LLMs.",
+    "long": [
+      "An independent Spanish-language travel guide to the FIFA World Cup 2026 across Mexico, the USA and Canada, engineered from day one to rank in search engines and to be cited by LLMs such as ChatGPT, Claude, Perplexity and Google AI Overviews.",
+      "Every page ships schema.org JSON-LD through schema-dts, a clear heading hierarchy and short quotable answers, plus an llms.txt manifest for AI crawlers. Pages are generated statically from typed JSON data (16 cities, 16 stadiums, 48 teams, around 200 pages) with no CMS, with Spanish and English routing and hreflang alternates.",
+      "The core bet: search traffic and LLM citations are now the same funnel, and sites built for one tend to win the other."
+    ],
+    "tags": [
+      "Next.js 16",
+      "schema-dts",
+      "llms.txt",
+      "SEO",
+      "GEO"
+    ],
+    "repo": "https://github.com/vvazquezcolina/superfan1",
+    "demo": "https://www.superfaninfo.com",
+    "video": "/video/superfan1",
+    "alt": "Scrolling the SuperFan Mundial 2026 home page",
     "stars": 0
   },
   {
     "slug": "coffee-rush",
     "title": "Retro Café Rush",
-    "short": "A zero-dependency retro 2D arcade game in a single HTML file on the Canvas API. Fitting, for a café.",
+    "short": "Zero-dependency retro arcade game in a single HTML file on the Canvas API.",
     "long": [
       "Serve coffee down three lanes, dodge orders, grab power-ups and survive two bosses. One HTML file, the Canvas 2D API and a single-commit deploy to Vercel.",
       "A reminder that the browser ships with a competent game engine: about 60 FPS on a mid-range phone, high scores in localStorage, WebAudio sound and full touch controls, with no build step, bundler or dependencies.",
@@ -172,30 +172,8 @@
     ],
     "repo": "https://github.com/vvazquezcolina/coffee-rush",
     "demo": "https://coffee-rush.vercel.app",
-    "image": "/img/projects/coffee-rush.webp",
-    "imageAlt": "Screenshot of Retro Café Rush: a glowing magenta pixel title on a black arcade screen",
+    "video": "/video/coffee-rush",
+    "alt": "Retro Café Rush being played: switching lanes and serving coffee",
     "stars": 0
-  },
-  {
-    "slug": "tulumtkts2",
-    "title": "TulumTkts",
-    "short": "A trilingual tourism platform for Tulum. React, Express, TypeScript and Travelpayouts.",
-    "long": [
-      "An attempt to consolidate Tulum's fragmented booking ecosystem (events, villas, tours, transfers and flights) into a single trilingual storefront, so a traveler from Paris, New York or Mexico City could plan a full trip without bouncing between booking sites.",
-      "The public repo is the first iteration: Spanish, English and French routing with locale-aware SEO, a Travelpayouts adapter for activities, flights and hotels, affiliate click tracking and a build-time SEO pipeline. Its README is candid about what did not work, such as an unversioned adapter that broke when the API changed shape.",
-      "The repo is kept for reference; the rewrite lives in a private repo."
-    ],
-    "tags": [
-      "React",
-      "Express",
-      "TypeScript",
-      "Travelpayouts",
-      "i18n"
-    ],
-    "repo": "https://github.com/vvazquezcolina/tulumtkts2",
-    "demo": "https://www.tulumtkts.com",
-    "image": "/img/projects/tulumtkts2.webp",
-    "imageAlt": "Screenshot of the TulumTkts home page: tours and travel guides for Tulum over a photo of the Caribbean coast",
-    "stars": 2
   }
 ]
