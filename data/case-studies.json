@@ -1,0 +1,32 @@
+[
+  {
+    "title": "40 repos, one engineer",
+    "summary": "The math: how the workflow translates to a real maintenance load across 40+ repositories.",
+    "url": "https://github.com/vvazquezcolina/ai-agent-workflows/blob/main/case-studies/40-repos-one-engineer.md"
+  },
+  {
+    "title": "WhatsApp agent + CRM architecture",
+    "summary": "A production AI agent with dual-mode (auto / draft) safety. What humans drove, what agents implemented and where the boundary sits.",
+    "url": "https://github.com/vvazquezcolina/ai-agent-workflows/blob/main/case-studies/whatsapp-agent-architecture.md"
+  },
+  {
+    "title": "Role-scoped MCP server",
+    "summary": "One MCP server over four production business systems, used from Claude, ChatGPT and an internal WhatsApp agent. Per-role scope and field redaction enforced in code, never in the prompt.",
+    "url": "https://github.com/vvazquezcolina/ai-agent-workflows/blob/main/case-studies/role-scoped-mcp-server.md"
+  },
+  {
+    "title": "Mandala monorepo deploy-block bypass",
+    "summary": "An architectural workaround for a vendor-imposed deploy block: the kind of problem agents can't solve alone, but where agent implementation makes the workaround tractable.",
+    "url": "https://github.com/vvazquezcolina/ai-agent-workflows/blob/main/case-studies/mandala-monorepo-nsnb-bypass.md"
+  },
+  {
+    "title": "Instagram feeds, build vs. buy",
+    "summary": "Latest posts on 12 brand sites (24 accounts) for $0 in licenses vs. US$140–720/year quoted. Least-privilege tokens, runtime fetch with edge cache.",
+    "url": "https://github.com/vvazquezcolina/ai-agent-workflows/blob/main/case-studies/instagram-feed-build-vs-buy.md"
+  },
+  {
+    "title": "Two bandwidth spikes, two diagnoses",
+    "summary": "Same symptom on the bill, opposite causes: crawlers in May, paid campaign traffic in August. The evidence that told them apart and the fixes that fit each.",
+    "url": "https://github.com/vvazquezcolina/ai-agent-workflows/blob/main/case-studies/bandwidth-spikes-two-diagnoses.md"
+  }
+]

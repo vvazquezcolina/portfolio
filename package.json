@@ -1,0 +1,13 @@
+{
+  "name": "victor-vazquez-portfolio",
+  "private": true,
+  "type": "module",
+  "description": "Victor Vázquez's portfolio: static site, no dependencies.",
+  "scripts": {
+    "build": "node build.mjs",
+    "stars": "node scripts/stars.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
