@@ -19,7 +19,7 @@
     "repo": "https://github.com/vvazquezcolina/claude-tracking",
     "demo": null,
     "video": "/video/claude-tracking",
-    "alt": "Terminal running a real claude-tracking dry-run audit of acidmkt.com and printing the report",
+    "alt": "Terminal replaying a real claude-tracking dry-run audit of acidmkt.com, then the first lines of the report it wrote",
     "stars": 0
   },
   {
@@ -40,7 +40,7 @@
     "repo": "https://github.com/vvazquezcolina/design-coloseum",
     "demo": "https://design-colosseum.vercel.app",
     "video": "/video/design-coloseum",
-    "alt": "Design Colosseum results viewer going from the grid of AI-built sites to one site and its blind score",
+    "alt": "Design Colosseum results viewer: from the grid of AI-built sites to one site scored 48 out of 50, with its breakdown",
     "stars": 1
   },
   {
@@ -63,7 +63,7 @@
     "repo": "https://github.com/vvazquezcolina/pricepoint-pricing-sandbox",
     "demo": "https://pricepoint-pricing-sandbox.vercel.app",
     "video": "/video/pricepoint-pricing-sandbox",
-    "alt": "Pricepoint Pricing Sandbox filling the pricing form and returning a suggested rate with its rationale",
+    "alt": "Pricepoint Pricing Sandbox: choosing a suite, filling the form and getting a suggested rate of $579 with its rationale",
     "stars": 0
   },
   {
@@ -86,7 +86,7 @@
     "repo": "https://github.com/vvazquezcolina/vcc-march-06",
     "demo": "https://vcc-march-06.vercel.app",
     "video": "/video/vcc-march-06",
-    "alt": "Festival Builder showing its 3D mainstage from different camera angles",
+    "alt": "Festival Builder: the 3D mainstage from front, three-quarter and top cameras while a laser array is added",
     "stars": 0
   },
   {
@@ -108,7 +108,7 @@
     "repo": "https://github.com/vvazquezcolina/ai-agent-workflows",
     "demo": null,
     "video": "/video/ai-agent-workflows",
-    "alt": "Scrolling through an ai-agent-workflows case study and its architecture diagram on GitHub",
+    "alt": "Scrolling the role-scoped MCP server case study on GitHub down to its architecture diagram",
     "stars": 0
   },
   {
@@ -130,7 +130,7 @@
     "repo": "https://github.com/vvazquezcolina/esli",
     "demo": "https://esli.vercel.app",
     "video": "/video/esli",
-    "alt": "Esli starting a game and playing a level",
+    "alt": "Esli: a match-3 battle against the Crow of Doubt, won in a few moves",
     "stars": 0
   },
   {
@@ -173,7 +173,7 @@
     "repo": "https://github.com/vvazquezcolina/coffee-rush",
     "demo": "https://coffee-rush.vercel.app",
     "video": "/video/coffee-rush",
-    "alt": "Retro Café Rush being played: switching lanes and serving coffee",
+    "alt": "Retro Café Rush being played: switching lanes, serving customers and building a combo",
     "stars": 0
   }
 ]

@@ -212,8 +212,8 @@ p { margin: 0; }
 .stars { flex: none; color: var(--muted); font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
 .stars svg { width: 0.8rem; height: 0.8rem; margin-right: 0.2rem; vertical-align: -0.05em; color: var(--accent); }
 
-.card > div { padding: 0.4rem 1.15rem 0; }
-.card > div p { color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
+.card > div:not(.media) { padding: 0.4rem 1.15rem 0; }
+.card > div:not(.media) p { color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.85rem 0 0; padding: 0; list-style: none; }
 .tags li {
