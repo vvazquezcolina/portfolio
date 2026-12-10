@@ -86,7 +86,7 @@
     "repo": "https://github.com/vvazquezcolina/vcc-march-06",
     "demo": "https://vcc-march-06.vercel.app",
     "video": "/video/vcc-march-06",
-    "alt": "Festival Builder: the 3D mainstage from front, three-quarter and top cameras while a laser array is added",
+    "alt": "Festival Builder: the full 3D mainstage at night, with floor lights pulsing to the beat, light bars, pyro and the LED screen",
     "stars": 0
   },
   {
@@ -108,7 +108,7 @@
     "repo": "https://github.com/vvazquezcolina/ai-agent-workflows",
     "demo": null,
     "video": "/video/ai-agent-workflows",
-    "alt": "Scrolling the role-scoped MCP server case study on GitHub down to its architecture diagram",
+    "alt": "Scrolling the role-scoped MCP server case study down to its architecture diagram: clients, the MCP server and four business systems",
     "stars": 0
   },
   {
@@ -130,7 +130,7 @@
     "repo": "https://github.com/vvazquezcolina/esli",
     "demo": "https://esli.vercel.app",
     "video": "/video/esli",
-    "alt": "Esli: a match-3 battle against the Crow of Doubt, won in a few moves",
+    "alt": "Esli: the title screen and the story, then a match-3 battle against the Crow of Doubt",
     "stars": 0
   },
   {

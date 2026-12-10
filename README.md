@@ -49,7 +49,7 @@ The hero shows "N contributions on GitHub in <year>". The number comes from
 `https://github.com/users/vvazquezcolina/contributions?from=<year>-01-01&to=<year>-12-31`
 (the same total as GraphQL `contributionCalendar.totalContributions`; it includes private work,
 so it says contributions, not commits). The build bakes it into the HTML; in the browser,
-`site.js` fetches `/api/contributions` and counts up to the fresh value. If GitHub fails, the API
+`site.js` fetches `/api/contributions/` (the site uses trailing slashes, so the bare path 308-redirects there) and counts up to the fresh value. If GitHub fails, the API
 answers 502 with the last known value and the page keeps the build number.
 
 ## Preview videos

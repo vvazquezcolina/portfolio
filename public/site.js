@@ -51,7 +51,7 @@ if (videos.length && "IntersectionObserver" in window) {
 // /api/contributions and count up from 90% of the value. Keeps the build number on failure.
 const counter = document.querySelector("[data-contributions]");
 if (counter) {
-  fetch("/api/contributions")
+  fetch("/api/contributions/")
     .then((response) => (response.ok ? response.json() : Promise.reject(new Error(String(response.status)))))
     .then(({ year, total }) => {
       if (!Number.isFinite(total)) return;
